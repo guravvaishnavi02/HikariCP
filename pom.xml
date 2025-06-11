@@ -43,7 +43,7 @@
       <mockito.version>3.7.7</mockito.version>
       <pax.exam.version>4.13.5</pax.exam.version>
       <pax.url.version>2.5.4</pax.url.version>
-      <postgresql.version>42.7.4</postgresql.version>
+      <postgresql.version>42.7.7</postgresql.version>
       <log4j.version>2.18.0</log4j.version>
       <slf4j.version>1.7.36</slf4j.version>
       <commons.csv.version>1.12.0</commons.csv.version>
